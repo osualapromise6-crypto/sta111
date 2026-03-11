@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cbt Exam</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+     <div id="timer" class="timer-header">
+            ⏱️ <span id="timerDisplay">10:00</span>
+        </div>
+    <body>
+        <h2>CBT exam</h2>
+        <div class="container">
+            <div class="question-area">
+    <p id="question"></p>
+    <div id="options"></div>
+
+
+    <div class="question-panel"
+    id="panel"></div><br>
+  
+  <br> <div class="buttons">
+        <button
+        onclick="prevQuestion()">Previous</button>
+        <button
+        onclick="nextQuestion()">Next</button>
+        <button onclick="submitExam()">Submit</button>
+    </div>
+ 
+    <script  src="question.js"></script>
+    <script  src="script.js"></script>
+    </body>
+</html>

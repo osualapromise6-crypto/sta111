@@ -1,0 +1,62 @@
+body{
+    background-color: #0f172a;
+    color: white;
+    font-family: Arial;
+
+
+}
+.container{
+     background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.03),
+    rgba(255, 255, 255, 0.01)
+  );
+  background-color: var(--card-bg-strong);
+  border-radius: var(--glass-radius);
+  padding: 28px;
+  box-shadow: 0 12px 40px rgba(2, 6, 23, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+.container:hover {
+  transform: translateY(-6px);
+}
+.page {
+  max-width: 1100px;
+  margin: 36px auto;
+  padding: 20px;
+}
+  input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+  outline: none;
+}
+input:focus,
+textarea:focus {
+  background: rgba(255, 255, 255, 0.07);
+}
+button:hover {
+  filter: brightness(1.02);
+  transform: translateY(-2px);
+}
+button{background-color:#ffb703;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    left: 10px;
+    right: 10px;
+    transform: none;
+    width: calc(100% - 20px);
+  }
+  .decor-svg {
+    width: 100px;
+    height: 100px;
+  }
+}
